@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
  <!-- Background (change fill to any color, or remove this line for transparent) -->
-  <rect width="64" height="64" rx="14" fill="#111827" />Ï
+  <rect width="64" height="64" rx="14" fill="#000000" />Ï
   
   <!-- Bold "R." -->
   <text
