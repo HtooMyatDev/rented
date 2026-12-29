@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-
+ <!-- Background (change fill to any color, or remove this line for transparent) -->
+  <rect width="64" height="64" rx="14" fill="#111827" />Ï
+  
   <!-- Bold "R." -->
   <text
     x="50%"
@@ -10,6 +12,6 @@
     font-size="40"
     font-weight="800"
     letter-spacing="-1"
-    fill="#000000"
-  >R<tspan fill="#ffffff">.</tspan></text>
+    fill="#ffffff"
+  >R<tspan fill="#ff0000">.</tspan></text>
 </svg>
