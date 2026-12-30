@@ -848,8 +848,13 @@ form div i {
 }
 
 @media (max-width: 1200px) {
+  nav .left,
   nav .right {
-    display: none;
+    gap: 2rem;
+  }
+
+  nav .left {
+    margin-right: 20px;
   }
 
   .contact_container .secondHead {
@@ -861,7 +866,8 @@ form div i {
 }
 
 @media (max-width: 1000px) {
-  nav .left {
+  nav .left,
+  nav .right {
     display: none;
   }
 

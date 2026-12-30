@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Rented</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./auth.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="./auth.js" defer></script>
+  </head>
+  <body>
+    <header class="auth-nav">
+      <a href="./index.html" class="auth-brand">Rented<span>.</span></a>
+      <div class="auth-nav-actions">
+        <a href="./index.html" class="auth-nav-link">Home</a>
+        <a href="./signin.html" class="auth-nav-btn">Sign in</a>
+      </div>
+    </header>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <section class="auth-visual" aria-label="Rented VIP membership benefits">
+          <div class="visual-copy">
+            <span class="visual-badge">Join Rented VIP</span>
+            <h1>Start your luxury drive today.</h1>
+            <p>
+              Create a free account to browse curated performance cars, save
+              your favorites, and book in seconds.
+            </p>
+          </div>
+
+          <div class="visual-car-wrap">
+            <img
+              src="./photos/car3.png"
+              alt="White Porsche 911 GT3 RS 4.0 sports car"
+              class="visual-car"
+            />
+          </div>
+
+          <ul class="visual-highlights">
+            <li><i class="bx bxs-group"></i> 12,460+ Satisfied Clients</li>
+            <li><i class="bx bxs-calendar-check"></i> Instant Online Booking</li>
+            <li><i class="bx bx-money-withdraw"></i> Best Price Guaranteed</li>
+          </ul>
+        </section>
+
+        <section class="auth-form-panel">
+          <div class="form-header">
+            <h2>Create Account</h2>
+            <p>Join Rented and experience luxury on your schedule.</p>
+          </div>
+
+          <form id="signupForm" class="auth-form" novalidate>
+            <div
+              id="authAlert"
+              class="auth-alert"
+              role="alert"
+              aria-live="polite"
+              hidden
+            ></div>
+
+            <div class="field-group">
+              <label for="signupName">Full name</label>
+              <div class="input-wrap">
+                <i class="bx bx-user input-icon" aria-hidden="true"></i>
+                <input
+                  type="text"
+                  id="signupName"
+                  name="name"
+                  placeholder="Alex Morgan"
+                  autocomplete="name"
+                  minlength="2"
+                  required
+                />
+              </div>
+              <span class="field-error" id="signupNameError"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="signupEmail">Email address</label>
+              <div class="input-wrap">
+                <i class="bx bx-envelope input-icon" aria-hidden="true"></i>
+                <input
+                  type="email"
+                  id="signupEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <span class="field-error" id="signupEmailError"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="signupPassword">Password</label>
+              <div class="input-wrap">
+                <i class="bx bx-lock-alt input-icon" aria-hidden="true"></i>
+                <input
+                  type="password"
+                  id="signupPassword"
+                  name="password"
+                  class="has-toggle"
+                  placeholder="At least 8 characters"
+                  autocomplete="new-password"
+                  minlength="8"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  data-toggle-password="signupPassword"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  <i class="bx bx-hide" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="strength-meter" aria-live="polite">
+                <div class="strength-track">
+                  <span id="strengthBar" class="strength-bar"></span>
+                </div>
+                <span id="strengthLabel" class="strength-label">Strength</span>
+              </div>
+              <span class="field-error" id="signupPasswordError"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="signupConfirm">Confirm password</label>
+              <div class="input-wrap">
+                <i class="bx bx-shield-quarter input-icon" aria-hidden="true"></i>
+                <input
+                  type="password"
+                  id="signupConfirm"
+                  name="confirmPassword"
+                  class="has-toggle"
+                  placeholder="Re-enter your password"
+                  autocomplete="new-password"
+                  required
+                />
+                <button
+                  type="button"
+                  class="toggle-password"
+                  data-toggle-password="signupConfirm"
+                  aria-label="Show confirm password"
+                  aria-pressed="false"
+                >
+                  <i class="bx bx-hide" aria-hidden="true"></i>
+                </button>
+              </div>
+              <span class="field-error" id="signupConfirmError"></span>
+            </div>
+
+            <div class="field-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="signupTerms" name="terms" required />
+                <span>
+                  I agree to the <a href="./index.html#contact">Terms of Service</a>
+                  and <a href="./index.html#contact">Privacy Policy</a>.
+                </span>
+              </label>
+              <span class="field-error" id="signupTermsError"></span>
+            </div>
+
+            <button type="submit" class="auth-submit">
+              <span>Create Account</span>
+              <i class="bx bx-right-arrow-alt" aria-hidden="true"></i>
+            </button>
+          </form>
+
+          <div class="auth-divider">or sign up with</div>
+
+          <div class="social-auth">
+            <button
+              type="button"
+              class="social-btn"
+              data-demo-action="social"
+              data-provider="Google"
+            >
+              <i class="fa-brands fa-google" aria-hidden="true"></i>
+              <span>Google</span>
+            </button>
+            <button
+              type="button"
+              class="social-btn"
+              data-demo-action="social"
+              data-provider="Facebook"
+            >
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+              <span>Facebook</span>
+            </button>
+          </div>
+
+          <p class="auth-switch">
+            Already have an account?
+            <a href="./signin.html">Sign in</a>
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
